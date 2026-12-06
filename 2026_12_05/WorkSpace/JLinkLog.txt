@@ -1,0 +1,146 @@
+T0B64 000:487.760   SEGGER J-Link V7.96 Log File
+T0B64 000:488.586   DLL Compiled: Mar  7 2024 16:45:42
+T0B64 000:488.684   Logging started @ 2026-12-06 05:16
+T0B64 000:488.776   Process: D:\SoftWare\Keil5\UV4\UV4.exe
+T0B64 000:488.880 - 488.866ms
+T0B64 000:488.993 JLINK_SetWarnOutHandler(...)
+T0B64 000:489.086 - 0.102ms
+T0B64 000:489.180 JLINK_OpenEx(...)
+T0B64 000:501.550   Firmware: J-Link V9 compiled May  7 2021 16:26:12
+T0B64 000:506.140   Firmware: J-Link V9 compiled May  7 2021 16:26:12
+T0B64 000:507.538   Decompressing FW timestamp took 844 us
+T0B64 000:525.426   Hardware: V9.40
+T0B64 000:525.671   S/N: 69405585
+T0B64 000:525.780   OEM: SEGGER
+T0B64 000:525.892   Feature(s): RDI, GDB, FlashDL, FlashBP, JFlash
+T0B64 000:531.527   Bootloader: (Could not read)
+T0B64 000:536.438   TELNET listener socket opened on port 19021
+T0B64 000:536.855   WEBSRV WEBSRV_Init(): Starting webserver thread(s)
+T0B64 000:537.409   WEBSRV Webserver running on local port 19080
+T0B64 000:537.830   Looking for J-Link GUI Server exe at: D:\SoftWare\Keil5\ARM\Segger\JLinkGUIServer.exe
+T0B64 000:538.784   Looking for J-Link GUI Server exe at: C:\Program Files\SEGGER\JLink_V796\JLinkGUIServer.exe
+T0B64 000:539.220   Forking J-Link GUI Server: C:\Program Files\SEGGER\JLink_V796\JLinkGUIServer.exe
+T0B64 000:641.808   J-Link GUI Server info: "J-Link GUI server V7.96 "
+T0B64 000:675.243 - 158.959ms returns "O.K."
+T0B64 000:675.365 JLINK_GetEmuCaps()
+T0B64 000:675.440 - 0.024ms returns 0xB9FF7BBF
+T0B64 000:675.486 JLINK_TIF_GetAvailable(...)
+T0B64 000:676.399 - 0.911ms
+T0B64 000:676.486 JLINK_SetErrorOutHandler(...)
+T0B64 000:676.511 - 0.025ms
+T0B64 000:677.331 JLINK_ExecCommand("ProjectFile = "D:\github\Learning-of-uCOSII\2026_12_05\WorkSpace\JLinkSettings.ini"", ...). 
+T0B64 000:747.966   Ref file found at: D:\SoftWare\Keil5\ARM\Segger\JLinkDevices.ref
+T0B64 000:748.469   REF file references invalid XML file: C:\Program Files\SEGGER\JLink_V796\JLinkDevices.xml
+T0B64 000:810.615 - 133.291ms returns 0x00
+T0B64 000:810.688 JLINK_ExecCommand("Device = STM32F103C8", ...). 
+T0B64 000:814.011   Device "STM32F103C8" selected.
+T0B64 000:814.916 - 4.209ms returns 0x00
+T0B64 000:814.956 JLINK_ExecCommand("DisableConnectionTimeout", ...). 
+T0B64 000:814.974 - 0.002ms returns 0x01
+T0B64 000:814.990 JLINK_GetHardwareVersion()
+T0B64 000:815.017 - 0.013ms returns 94000
+T0B64 000:815.031 JLINK_GetDLLVersion()
+T0B64 000:815.044 - 0.012ms returns 79600
+T0B64 000:815.058 JLINK_GetOEMString(...)
+T0B64 000:815.072 JLINK_GetFirmwareString(...)
+T0B64 000:815.084 - 0.012ms
+T0B64 000:815.104 JLINK_GetDLLVersion()
+T0B64 000:815.116 - 0.012ms returns 79600
+T0B64 000:815.129 JLINK_GetCompileDateTime()
+T0B64 000:815.141 - 0.012ms
+T0B64 000:815.158 JLINK_GetFirmwareString(...)
+T0B64 000:815.173 - 0.015ms
+T0B64 000:815.190 JLINK_GetHardwareVersion()
+T0B64 000:815.205 - 0.014ms returns 94000
+T0B64 000:815.222 JLINK_GetSN()
+T0B64 000:815.237 - 0.014ms returns 69405585
+T0B64 000:815.254 JLINK_GetOEMString(...)
+T0B64 000:815.275 JLINK_TIF_Select(JLINKARM_TIF_JTAG)
+T0B64 000:820.421 - 5.144ms returns 0x00
+T0B64 000:820.504 JLINK_HasError()
+T0B64 000:820.589 JLINK_SetSpeed(5000)
+T0B64 000:821.200 - 0.617ms
+T0B64 000:822.201 JLINK_HasError()
+T0B64 000:822.254 JLINK_SetResetType(JLINKARM_RESET_TYPE_NORMAL)
+T0B64 000:822.288 - 0.033ms returns JLINKARM_RESET_TYPE_NORMAL
+T0B64 000:822.333 JLINK_Reset()
+T0B64 000:823.457   InitTarget() start
+T0B64 000:823.491    J-Link Script File: Executing InitTarget()
+T0B64 000:824.465   JTAG selected. Identifying JTAG Chain...
+T0B64 000:829.833   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T0B64 000:830.656   Error: Scanning JTAG chain failed.
+T0B64 000:830.679   Can not attach to CPU. Trying connect under reset.
+T0B64 000:883.178   JTAG selected. Identifying JTAG Chain...
+T0B64 000:886.452   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T0B64 000:887.891   Error: Scanning JTAG chain failed.
+T0B64 000:887.990   Connecting to CPU via connect under reset failed.
+T0B64 000:939.667   InitTarget() end - Took 116ms
+T0B64 000:940.171   Connect failed. Resetting via Reset pin and trying again.
+T0B64 001:003.216   InitTarget() start
+T0B64 001:003.415    J-Link Script File: Executing InitTarget()
+T0B64 001:004.846   JTAG selected. Identifying JTAG Chain...
+T0B64 001:007.712   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T0B64 001:008.778   Error: Scanning JTAG chain failed.
+T0B64 001:008.868   Can not attach to CPU. Trying connect under reset.
+T0B64 001:061.092   JTAG selected. Identifying JTAG Chain...
+T0B64 001:063.571   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T0B64 001:064.420   Error: Scanning JTAG chain failed.
+T0B64 001:064.517   Connecting to CPU via connect under reset failed.
+T0B64 001:116.127   InitTarget() end - Took 112ms
+T0B64 001:116.243 - 293.909ms
+T0B64 001:116.491 JLINK_GetIdData(pIdData)
+T0B64 001:117.272   InitTarget() start
+T0B64 001:117.371    J-Link Script File: Executing InitTarget()
+T0B64 001:119.316   JTAG selected. Identifying JTAG Chain...
+T0B64 001:121.847   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T0B64 001:122.745   Error: Scanning JTAG chain failed.
+T0B64 001:122.849   Can not attach to CPU. Trying connect under reset.
+T0B64 001:174.643   JTAG selected. Identifying JTAG Chain...
+T0B64 001:176.763   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T0B64 001:177.602   Error: Scanning JTAG chain failed.
+T0B64 001:177.681   Connecting to CPU via connect under reset failed.
+T0B64 001:229.091   InitTarget() end - Took 111ms
+T0B64 001:229.292   Connect failed. Resetting via Reset pin and trying again.
+T0B64 001:295.753   InitTarget() start
+T0B64 001:295.959    J-Link Script File: Executing InitTarget()
+T0B64 001:297.637   JTAG selected. Identifying JTAG Chain...
+T0B64 001:301.166   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T0B64 001:303.001   Error: Scanning JTAG chain failed.
+T0B64 001:303.193   Can not attach to CPU. Trying connect under reset.
+T0B64 001:356.258   JTAG selected. Identifying JTAG Chain...
+T0B64 001:359.628   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T0B64 001:362.474   Error: Scanning JTAG chain failed.
+T0B64 001:362.666   Connecting to CPU via connect under reset failed.
+T0B64 001:414.229   InitTarget() end - Took 118ms
+T0B64 001:414.434 - 297.942ms
+T0B64 001:414.555 JLINK_GetIdData(pIdData)
+T0B64 001:416.011   InitTarget() start
+T0B64 001:416.194    J-Link Script File: Executing InitTarget()
+T0B64 001:417.547   JTAG selected. Identifying JTAG Chain...
+T0B64 001:421.132   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T0B64 001:422.768   Error: Scanning JTAG chain failed.
+T0B64 001:422.957   Can not attach to CPU. Trying connect under reset.
+T0B64 001:476.693   JTAG selected. Identifying JTAG Chain...
+T0B64 001:480.773   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T0B64 001:482.619   Error: Scanning JTAG chain failed.
+T0B64 001:482.817   Connecting to CPU via connect under reset failed.
+T0B64 001:534.056   InitTarget() end - Took 117ms
+T0B64 001:534.246   Connect failed. Resetting via Reset pin and trying again.
+T0B64 001:598.654   InitTarget() start
+T0B64 001:598.854    J-Link Script File: Executing InitTarget()
+T0B64 001:601.159   JTAG selected. Identifying JTAG Chain...
+T0B64 001:603.954   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T0B64 001:605.523   Error: Scanning JTAG chain failed.
+T0B64 001:605.710   Can not attach to CPU. Trying connect under reset.
+T0B64 001:658.957   JTAG selected. Identifying JTAG Chain...
+T0B64 001:662.551   TotalIRLen = ?, IRPrint = 0x..000000000000000000000000
+T0B64 001:664.080   Error: Scanning JTAG chain failed.
+T0B64 001:664.296   Connecting to CPU via connect under reset failed.
+T0B64 001:715.837   InitTarget() end - Took 116ms
+T0B64 001:716.045 - 301.490ms
+T0B64 001:751.472 JLINK_GetFirmwareString(...)
+T0B64 001:751.638 - 0.166ms
+T0B64 012:245.343 JLINK_Close()
+T0B64 012:290.702 - 45.357ms
+T0B64 012:290.822   
+T0B64 012:290.900   Closed
